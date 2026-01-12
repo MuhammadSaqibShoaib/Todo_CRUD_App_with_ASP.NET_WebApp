@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.NET Learning\\ASP .NET Core Web API\\CRUDAppUsingASPCoreWebAPI\\CRUDAppUsingASPWebAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F302D9A-F722-4ACF-ADF1-4C8E953EBFF8}|CRUDAppUsingASPWebAPI.csproj|d:\\.net learning\\asp .net core web api\\crudappusingaspcorewebapi\\crudappusingaspwebapi\\views\\todo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F302D9A-F722-4ACF-ADF1-4C8E953EBFF8}|CRUDAppUsingASPWebAPI.csproj|solutionrelative:views\\todo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F302D9A-F722-4ACF-ADF1-4C8E953EBFF8}|CRUDAppUsingASPWebAPI.csproj|d:\\.net learning\\asp .net core web api\\crudappusingaspcorewebapi\\crudappusingaspwebapi\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F302D9A-F722-4ACF-ADF1-4C8E953EBFF8}|CRUDAppUsingASPWebAPI.csproj|solutionrelative:controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F302D9A-F722-4ACF-ADF1-4C8E953EBFF8}|CRUDAppUsingASPWebAPI.csproj|d:\\.net learning\\asp .net core web api\\crudappusingaspcorewebapi\\crudappusingaspwebapi\\views\\todo\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F302D9A-F722-4ACF-ADF1-4C8E953EBFF8}|CRUDAppUsingASPWebAPI.csproj|solutionrelative:views\\todo\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F302D9A-F722-4ACF-ADF1-4C8E953EBFF8}|CRUDAppUsingASPWebAPI.csproj|d:\\.net learning\\asp .net core web api\\crudappusingaspcorewebapi\\crudappusingaspwebapi\\views\\todo\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F302D9A-F722-4ACF-ADF1-4C8E953EBFF8}|CRUDAppUsingASPWebAPI.csproj|solutionrelative:views\\todo\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F302D9A-F722-4ACF-ADF1-4C8E953EBFF8}|CRUDAppUsingASPWebAPI.csproj|d:\\.net learning\\asp .net core web api\\crudappusingaspcorewebapi\\crudappusingaspwebapi\\views\\todo\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F302D9A-F722-4ACF-ADF1-4C8E953EBFF8}|CRUDAppUsingASPWebAPI.csproj|solutionrelative:views\\todo\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F302D9A-F722-4ACF-ADF1-4C8E953EBFF8}|CRUDAppUsingASPWebAPI.csproj|d:\\.net learning\\asp .net core web api\\crudappusingaspcorewebapi\\crudappusingaspwebapi\\models\\todomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F302D9A-F722-4ACF-ADF1-4C8E953EBFF8}|CRUDAppUsingASPWebAPI.csproj|solutionrelative:models\\todomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\.NET Learning\\ASP .NET Core Web API\\CRUDAppUsingASPCoreWebAPI\\CRUDAppUsingASPWebAPI\\Views\\Todo\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Todo\\Delete.cshtml",
+              "ToolTip": "D:\\.NET Learning\\ASP .NET Core Web API\\CRUDAppUsingASPCoreWebAPI\\CRUDAppUsingASPWebAPI\\Views\\Todo\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Todo\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T23:53:19.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\.NET Learning\\ASP .NET Core Web API\\CRUDAppUsingASPCoreWebAPI\\CRUDAppUsingASPWebAPI\\Views\\Todo\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Todo\\Details.cshtml",
+              "ToolTip": "D:\\.NET Learning\\ASP .NET Core Web API\\CRUDAppUsingASPCoreWebAPI\\CRUDAppUsingASPWebAPI\\Views\\Todo\\Details.cshtml",
+              "RelativeToolTip": "Views\\Todo\\Details.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T23:49:44.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\.NET Learning\\ASP .NET Core Web API\\CRUDAppUsingASPCoreWebAPI\\CRUDAppUsingASPWebAPI\\Views\\Todo\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Todo\\Edit.cshtml",
+              "ToolTip": "D:\\.NET Learning\\ASP .NET Core Web API\\CRUDAppUsingASPCoreWebAPI\\CRUDAppUsingASPWebAPI\\Views\\Todo\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Todo\\Edit.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABAAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T23:04:08.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\.NET Learning\\ASP .NET Core Web API\\CRUDAppUsingASPCoreWebAPI\\CRUDAppUsingASPWebAPI\\Views\\Todo\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Todo\\Index.cshtml",
+              "ToolTip": "D:\\.NET Learning\\ASP .NET Core Web API\\CRUDAppUsingASPCoreWebAPI\\CRUDAppUsingASPWebAPI\\Views\\Todo\\Index.cshtml",
+              "RelativeToolTip": "Views\\Todo\\Index.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T22:02:25.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TodoController.cs",
+              "DocumentMoniker": "D:\\.NET Learning\\ASP .NET Core Web API\\CRUDAppUsingASPCoreWebAPI\\CRUDAppUsingASPWebAPI\\Controllers\\TodoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TodoController.cs",
+              "ToolTip": "D:\\.NET Learning\\ASP .NET Core Web API\\CRUDAppUsingASPCoreWebAPI\\CRUDAppUsingASPWebAPI\\Controllers\\TodoController.cs",
+              "RelativeToolTip": "Controllers\\TodoController.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAhwHIAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T21:45:19.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TodoModel.cs",
+              "DocumentMoniker": "D:\\.NET Learning\\ASP .NET Core Web API\\CRUDAppUsingASPCoreWebAPI\\CRUDAppUsingASPWebAPI\\Models\\TodoModel.cs",
+              "RelativeDocumentMoniker": "Models\\TodoModel.cs",
+              "ToolTip": "D:\\.NET Learning\\ASP .NET Core Web API\\CRUDAppUsingASPCoreWebAPI\\CRUDAppUsingASPWebAPI\\Models\\TodoModel.cs",
+              "RelativeToolTip": "Models\\TodoModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T21:43:56.821Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
